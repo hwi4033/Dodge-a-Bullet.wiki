@@ -20,3 +20,6 @@ void Update()
     }
 }
 ```
+![스크린샷(1)](https://github.com/user-attachments/assets/3892d60a-5083-4db7-a823-16c523e52e7b)
+
+런칭패드가 위치를 바꿔가며 플레이어를 향해 총알을 발사한다.

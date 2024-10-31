@@ -21,3 +21,7 @@ private void FixedUpdate()
     OnMove();
 }
 ```
+
+![스크린샷(2)](https://github.com/user-attachments/assets/05ca2c3f-2493-4f47-9ca2-8390043bb695)
+
+
